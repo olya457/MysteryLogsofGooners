@@ -1,4 +1,4 @@
-package com.mysterylogsofgooners
+package com.mystery.logsof.gooners
 
 import android.app.Application
 import com.facebook.react.PackageList

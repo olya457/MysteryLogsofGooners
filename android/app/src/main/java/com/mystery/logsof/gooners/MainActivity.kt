@@ -1,4 +1,4 @@
-package com.mysterylogsofgooners
+package com.mystery.logsof.gooners
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
